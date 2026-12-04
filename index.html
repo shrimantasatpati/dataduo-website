@@ -69,7 +69,7 @@
         <div class="hero-content reveal">
           <div class="badge">
             <span class="badge-dot"></span>
-            Greater Kolkata Area &middot; Remote Worldwide
+            Est. 2023 &middot; Greater Kolkata Area &middot; Remote Worldwide
           </div>
           <h1>
             Exploring <span class="gradient-text">Data Science, Applied AI</span> &amp; Strategic Growth.
@@ -410,6 +410,10 @@
 
           <div class="info-list">
             <div class="info-item">
+              <span class="info-label">WhatsApp Direct</span>
+              <a href="https://wa.me/916289982030" target="_blank" rel="noopener noreferrer">+91 62899 82030 (Chat on WhatsApp &rarr;)</a>
+            </div>
+            <div class="info-item">
               <span class="info-label">Contact Email</span>
               <a href="mailto:dataduo23@gmail.com">dataduo23@gmail.com</a>
             </div>
@@ -499,6 +503,7 @@
         <a href="#about">About</a>
         <a href="#services">Services</a>
         <a href="#insights">AI Insights</a>
+        <a href="https://wa.me/916289982030" target="_blank" rel="noopener noreferrer">WhatsApp</a>
         <a href="mailto:dataduo23@gmail.com">dataduo23@gmail.com</a>
         <a href="https://www.linkedin.com/company/dataduo-official/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://www.linkedin.com/company/dataduo-official/services/" target="_blank" rel="noopener noreferrer">LinkedIn Services</a>
@@ -526,9 +531,18 @@
       <button class="modal-close" id="closeProposalModal" aria-label="Close modal">&times;</button>
       <span class="eyebrow">Brief Prepared</span>
       <h3 id="proposalModalTitle">Your DataDuo Proposal Brief is Ready</h3>
-      <p class="modal-desc">Copy your formatted request below to message us directly on LinkedIn, or open it in your email app:</p>
+      <p class="modal-desc">Send your formatted brief directly to DataDuo on WhatsApp, LinkedIn, or Email:</p>
       <pre class="brief-preview" id="briefPreview"></pre>
       <div class="modal-actions">
+        <a
+          class="btn btn-whatsapp"
+          id="whatsappProposalBtn"
+          href="https://wa.me/916289982030"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Send via WhatsApp &rarr;
+        </a>
         <button class="btn btn-primary" id="copyBriefBtn">Copy Brief</button>
         <a
           class="btn btn-secondary"
@@ -541,6 +555,82 @@
         <a class="btn btn-secondary" id="mailtoBtn" href="#">Open Email App</a>
       </div>
     </div>
+  </div>
+
+  <!-- Floating Knowledge Base Chatbot (Routes to WhatsApp) -->
+  <div class="chatbot-root" id="chatbotRoot">
+    <div class="chat-panel" id="chatPanel" role="dialog" aria-label="DataDuo AI Assistant" hidden>
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <div class="chat-avatar" aria-hidden="true">DD</div>
+          <div>
+            <h3>DataDuo Assistant</h3>
+            <p><span class="chat-status-dot"></span> Website KB &middot; Routes to WhatsApp</p>
+          </div>
+        </div>
+        <div class="chat-header-actions">
+          <a
+            class="chat-wa-mini"
+            href="https://wa.me/916289982030?text=Hi%20DataDuo%2C%20I%20would%20like%20to%20inquire%20about%20your%20services."
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Open WhatsApp directly"
+          >
+            WhatsApp
+          </a>
+          <button class="chat-close" id="chatClose" aria-label="Close chat">&times;</button>
+        </div>
+      </div>
+
+      <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+
+      <div class="chat-suggestions" id="chatSuggestions" aria-label="Suggested questions">
+        <button type="button" class="chat-chip" data-query="What services does DataDuo offer?">All 10 Services</button>
+        <button type="button" class="chat-chip" data-query="Tell me about Resume Writing and Review">Resume Writing</button>
+        <button type="button" class="chat-chip" data-query="How does Business Analytics & AI consulting work?">Analytics &amp; AI</button>
+        <button type="button" class="chat-chip" data-query="What is your pricing and turnaround time?">Pricing</button>
+      </div>
+
+      <form class="chat-input-bar" id="chatForm">
+        <input
+          type="text"
+          id="chatInput"
+          placeholder="Ask about services, pricing, AI, or coaching..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit" class="chat-send-btn" aria-label="Send message">Send</button>
+      </form>
+
+      <div class="chat-footer-route">
+        <label class="chat-autoroute">
+          <input type="checkbox" id="autoRouteWa" />
+          <span>Auto-open WhatsApp on query</span>
+        </label>
+        <a
+          class="chat-wa-all"
+          id="chatWaAll"
+          href="https://wa.me/916289982030?text=Hi%20DataDuo%2C%20I%20have%20a%20question%20from%20your%20website."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Send Chat to WhatsApp &rarr;
+        </a>
+      </div>
+    </div>
+
+    <button
+      class="chat-launcher"
+      id="chatToggle"
+      aria-label="Open DataDuo Assistant"
+      aria-expanded="false"
+    >
+      <span class="chat-launcher-dot" aria-hidden="true"></span>
+      <svg class="chat-launcher-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <span class="chat-launcher-label">Ask DataDuo</span>
+    </button>
   </div>
 
   <script src="script.js"></script>
